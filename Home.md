@@ -7,3 +7,7 @@
 ### Обновление страницы каждые X секунд
 `<meta http-equiv="refresh" content="5>`
 [Стак](https://stackoverflow.com/questions/2787679/how-to-reload-page-every-5-seconds)
+
+### Картинка не увеличивалась на 200%
+`flex-shrink: 0;`
+[Моя ишшу](https://github.com/verymoko/verymoko.github.io/issues/1)
