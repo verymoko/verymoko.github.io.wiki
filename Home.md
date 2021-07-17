@@ -14,6 +14,6 @@
 
 ### Крутилка дива за курсором
 [Стак](https://stackoverflow.com/questions/37261051/rotate-div-to-mouse-position/37261284)
-const angle = Math.atan2(clientY - arrowCenter.y, clientX - arrowCenter.x);`
+`const angle = Math.atan2(clientY - arrowCenter.y, clientX - arrowCenter.x);
 ↓
 const angle = Math.atan2(clientY - arrowCenter.y, clientX - arrowCenter.x) - Math.PI;`
